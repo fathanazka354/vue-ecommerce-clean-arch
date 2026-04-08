@@ -1,0 +1,1802 @@
+
+> vue-ecommerce@1.0.0 dev
+> vite
+
+Port 5173 is in use, trying another one...
+
+  VITE v6.4.2  ready in 414 ms
+
+  ➜  Local:   http://localhost:5174/
+  ➜  Network: use --host to expose
+2:30:54 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:30:54 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:30:54 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:30:54 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:31:04 PM [vite] http proxy error: /products?page=1&perPage=12&categoryId=1&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:31:04 PM [vite] http proxy error: /products?page=1&perPage=12&categoryId=1&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:31:04 PM [vite] http proxy error: /products?page=1&perPage=12&categoryId=2&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:31:04 PM [vite] http proxy error: /products?page=1&perPage=12&categoryId=2&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:31:05 PM [vite] http proxy error: /products?page=1&perPage=12&categoryId=3&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:31:05 PM [vite] http proxy error: /products?page=1&perPage=12&categoryId=3&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:31:38 PM [vite] (client) page reload src/types/index.ts
+2:31:39 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:31:39 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:31:39 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:31:39 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:31:54 PM [vite] http proxy error: /products?page=1&perPage=12&categoryId=1&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:31:54 PM [vite] http proxy error: /products?page=1&perPage=12&categoryId=1&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:32:02 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:32:02 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:32:02 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:32:02 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:32:04 PM [vite] (client) hmr update /src/views/product/ProductListView.vue, /src/assets/main.css
+2:32:44 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:32:44 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:32:44 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:32:44 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:33:40 PM [vite] (client) page reload src/views/home/HomeView.vue
+2:33:40 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:33:40 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:33:40 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:33:40 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:33:58 PM [vite] http proxy error: /products/featured
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:33:58 PM [vite] http proxy error: /products/featured
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:34:01 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:34:01 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:34:01 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:34:01 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:34:03 PM [vite] http proxy error: /products/macbook-pro-m3
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:34:21 PM [vite] http proxy error: /products/featured
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:34:21 PM [vite] http proxy error: /products/featured
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:34:28 PM [vite] http proxy error: /products/iphone-15-pro
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:34:31 PM [vite] http proxy error: /products/featured
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:34:31 PM [vite] http proxy error: /products/featured
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:35:42 PM [vite] http proxy error: /products/iphone-15-pro
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:36:05 PM [vite] http proxy error: /products/iphone-15-pro
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:36:08 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:36:08 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:36:08 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:36:08 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:37:17 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:37:17 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:37:17 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:37:17 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:37:35 PM [vite] http proxy error: /products/macbook-pro-m3
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:39:20 PM [vite] (client) page reload src/api/client.ts
+2:39:21 PM [vite] http proxy error: /products/macbook-pro-m3
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:39:21 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:39:21 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:39:21 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:39:21 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:39:31 PM [vite] (client) page reload src/composables/index.ts
+2:39:32 PM [vite] http proxy error: /products/macbook-pro-m3
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:39:32 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:39:32 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:39:32 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:39:32 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:39:37 PM [vite] (client) hmr update /src/views/product/ProductDetailView.vue, /src/assets/main.css
+2:39:37 PM [vite] http proxy error: /products/macbook-pro-m3
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:39:48 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:39:48 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:39:48 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:39:48 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:40:02 PM [vite] http proxy error: /products/iphone-15-pro
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:40:20 PM [vite] (client) page reload src/api/client.ts
+2:40:20 PM [vite] http proxy error: /products/iphone-15-pro
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:40:20 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:40:20 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:40:20 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:40:20 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:41:38 PM [vite] http proxy error: /products/iphone-15-pro
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:44:42 PM [vite] (client) page reload src/api/mockData.ts
+2:44:42 PM [vite] http proxy error: /products/iphone-15-pro
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:44:42 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:44:42 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:44:42 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:44:42 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:44:48 PM [vite] (client) hmr update /src/components/product/ProductCard.vue, /src/assets/main.css
+2:44:55 PM [vite] (client) hmr update /src/components/cart/CartItem.vue, /src/assets/main.css
+2:45:02 PM [vite] (client) hmr update /src/views/product/ProductDetailView.vue, /src/assets/main.css
+2:45:25 PM [vite] http proxy error: /products/featured
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:45:25 PM [vite] http proxy error: /products/featured
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:45:40 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:45:40 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:45:40 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:45:40 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:48:29 PM [vite] (client) page reload src/views/checkout/OrderListView.vue
+2:48:29 PM [vite] http proxy error: /products/iphone-15-pro
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:48:29 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:48:29 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:48:29 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:48:29 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:48:29 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:48:29 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:48:29 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:48:29 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:51:30 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:51:30 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:51:30 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:51:30 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:55:46 PM [vite] (client) hmr update /src/components/cart/CartItem.vue, /src/assets/main.css
+2:55:56 PM [vite] (client) hmr update /src/components/cart/CouponInput.vue, /src/assets/main.css
+2:56:12 PM [vite] (client) hmr update /src/views/cart/CartView.vue, /src/assets/main.css
+2:56:43 PM [vite] http proxy error: /products/featured
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:56:43 PM [vite] http proxy error: /products/featured
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:59:26 PM [vite] http proxy error: /auth/login
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:59:27 PM [vite] http proxy error: /products/featured
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:59:27 PM [vite] http proxy error: /products/featured
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:59:45 PM [vite] http proxy error: /orders
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:59:53 PM [vite] http proxy error: /auth/me
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:59:53 PM [vite] http proxy error: /products/featured
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:59:53 PM [vite] http proxy error: /products/featured
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:59:59 PM [vite] http proxy error: /auth/me
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:59:59 PM [vite] http proxy error: /products/featured
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+2:59:59 PM [vite] http proxy error: /products/featured
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:00:01 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:00:01 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:00:01 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:00:01 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:00:05 PM [vite] http proxy error: /products?page=1&perPage=12&categoryId=1&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:00:05 PM [vite] http proxy error: /products?page=1&perPage=12&categoryId=1&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:00:06 PM [vite] http proxy error: /products?page=1&perPage=12&categoryId=2&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:00:06 PM [vite] http proxy error: /products?page=1&perPage=12&categoryId=2&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:00:07 PM [vite] http proxy error: /products?page=1&perPage=12&categoryId=3&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:00:07 PM [vite] http proxy error: /products?page=1&perPage=12&categoryId=3&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:00:12 PM [vite] http proxy error: /products?page=1&perPage=12&categoryId=3&sortBy=price_asc
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:00:12 PM [vite] http proxy error: /products?page=1&perPage=12&categoryId=3&sortBy=price_asc
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:00:15 PM [vite] http proxy error: /products?page=1&perPage=12&categoryId=3&sortBy=price_desc
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:00:15 PM [vite] http proxy error: /products?page=1&perPage=12&categoryId=3&sortBy=price_desc
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:06:25 PM [vite] (client) page reload src/api/client.ts
+3:06:26 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:06:26 PM [vite] (client) Pre-transform error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+3:06:26 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:06:35 PM [vite] (client) page reload src/components.d.ts
+3:06:35 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:06:35 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:06:43 PM [vite] (client) page reload src/components.d.ts
+3:06:43 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:06:43 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:06:56 PM [vite] (client) page reload src/components.d.ts
+3:06:56 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:06:56 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:07:05 PM [vite] (client) page reload src/components.d.ts
+3:07:05 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:07:05 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:07:13 PM [vite] (client) page reload src/components.d.ts
+3:07:13 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:07:13 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:07:20 PM [vite] (client) page reload src/components.d.ts
+3:07:21 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:07:21 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:07:30 PM [vite] (client) page reload src/components.d.ts
+3:07:30 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:07:30 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:07:38 PM [vite] (client) page reload src/components.d.ts
+3:07:38 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:07:38 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:07:47 PM [vite] (client) page reload src/components.d.ts
+3:07:48 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:07:48 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:07:56 PM [vite] (client) hmr update /src/views/auth/LoginView.vue, /src/assets/main.css
+3:07:56 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:07:56 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:08:02 PM [vite] (client) hmr update /src/views/auth/LoginView.vue, /src/assets/main.css
+3:08:02 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:08:15 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:08:18 PM [vite] (client) page reload src/views/auth/RegisterView.vue
+3:08:18 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:08:18 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:08:33 PM [vite] (client) hmr update /src/views/product/ProductListView.vue, /src/assets/main.css
+3:08:33 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:08:33 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:09:28 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:10:13 PM [vite] (client) hmr update /src/views/product/ProductListView.vue, /src/assets/main.css
+3:10:13 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:10:13 PM [vite] Internal server error: Transform failed with 1 error:
+/Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6: ERROR: Invalid assignment target
+  Plugin: vite:esbuild
+  File: /Users/fathanazka/Downloads/vue_ecommerce/src/api/mock/mockAdapter.ts:32:6
+  
+  Invalid assignment target
+  30 |      if (mockResponse !== undefined) {
+  31 |        // Simulasikan delay network
+  32 |        await new Promise(resolve => setTimeout(resolve, MOCK_CONFIG.delay))
+     |        ^
+  33 |  
+  34 |        // "Hijack" request dengan melempar error khusus yang berisi data mock
+  
+      at failureErrorWithLog (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:1467:15)
+      at /Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:736:50
+      at responseCallbacks.<computed> (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:603:9)
+      at handleIncomingPacket (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:658:12)
+      at Socket.readFromStdout (/Users/fathanazka/Downloads/vue_ecommerce/node_modules/esbuild/lib/main.js:581:7)
+      at Socket.emit (node:events:519:28)
+      at addChunk (node:internal/streams/readable:559:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+      at Readable.push (node:internal/streams/readable:390:5)
+      at Pipe.onStreamRead (node:internal/stream_base_commons:191:23)
+3:11:33 PM [vite] (client) page reload src/api/mock/mockAdapter.ts
+3:11:34 PM [vite] http proxy error: /auth/me
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:11:34 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:11:34 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:11:35 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:11:35 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:11:35 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:11:35 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:11:36 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:11:36 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:12:34 PM [vite] (client) page reload src/api/mockData.ts
+3:12:35 PM [vite] http proxy error: /auth/me
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:12:35 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:12:35 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:12:36 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:12:36 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:12:36 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:12:36 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:12:37 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:12:37 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:12:41 PM [vite] (client) page reload src/composables/index.ts
+3:12:58 PM [vite] (client) page reload src/composables/index.ts
+3:12:59 PM [vite] http proxy error: /auth/me
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:12:59 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:12:59 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:13:00 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:13:00 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:13:00 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:13:00 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:13:01 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:13:01 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:13:41 PM [vite] (client) page reload src/api/mockData.ts
+3:13:42 PM [vite] http proxy error: /auth/me
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:13:42 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:13:42 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:13:43 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:13:43 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:13:43 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:13:43 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:13:44 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:13:44 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:19:26 PM [vite] (client) page reload src/api/endpoints/index.ts
+3:19:27 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:19:27 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:19:28 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:19:28 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:20:39 PM [vite] (client) page reload src/composables/index.ts
+3:20:41 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:20:41 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:20:41 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:20:41 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:28:24 PM [vite] (client) page reload src/router/index.ts
+3:28:25 PM [vite] (client) page reload src/components.d.ts
+3:28:26 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:28:26 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:28:27 PM [vite] http proxy error: /products?page=1&perPage=12&sortBy=newest
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:28:27 PM [vite] http proxy error: /categories
+Error: socket hang up
+    at Socket.socketOnEnd (node:_http_client:524:23)
+    at Socket.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+3:28:45 PM [vite] (client) hmr update /src/App.vue, /src/assets/main.css

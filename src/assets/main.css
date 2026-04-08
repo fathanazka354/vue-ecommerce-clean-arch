@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 
+  Global Styles 
+  Custom styles that don't fit into Tailwind utilities 
+*/
+body {
+  @apply bg-slate-50 text-slate-900;
+}
